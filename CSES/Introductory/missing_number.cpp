@@ -11,4 +11,5 @@ int main(){
         sum += x;
     }
     cout << (n*(n+1)/2 - sum);
+    return 0;
 }
