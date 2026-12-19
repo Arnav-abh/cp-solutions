@@ -11,9 +11,10 @@ int main(){
     cin >> x[0];
     for (ll i=1;i<n;i++){
         cin >> x[i];
-        while (x[i] < x[i-1]){
-            x[i]++;
-            moves++;
+        if (x[i] < x[i-1]){
+            moves += x[i-1] - x[i];
+            x[i] = x[i-1];
+            
         }
     }
     cout << moves;
