@@ -10,7 +10,7 @@ int main(){
     for(ll i=0;i<t;i++){
         cin>>a;
         cin >> b;
-        if (((a%3 + b%3) %3 == 0) && ((a <= 2*b && a >= b) || (b <= 2*a && b >= a))){
+        if (((a + b) %3 == 0) && (a <= 2*b) && (b <= 2*a)){
             cout << "YES" << "\n";
 
         }   
